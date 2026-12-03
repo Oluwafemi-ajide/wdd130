@@ -137,7 +137,7 @@ article {
 
 .contact-team .adventures-gallery img {
     width: 100%;
-    height: 220px; 
+    height: 220px;
     object-fit: cover;
     border-radius: 8px;
 }
@@ -290,7 +290,7 @@ header nav {
 /* Contact From Styling */
 .contact-form {
     background-color: var(--secondary-color);
-    padding: 2rem; 
+    padding: 2rem;
     border-radius: 8px;
     margin: 2rem 0;
 }
@@ -367,7 +367,6 @@ header nav {
     background-color: #1b4965;
 }
 
-
 /* Responsive Contact Page */
 @media screen and (max-width: 600px) {
 
@@ -433,5 +432,63 @@ header nav {
 
 }
 
+/* Trips Page Images */
+.trip-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 40px auto;
+    align-items: start;
+}
 
+.trip-info figure {
+    text-align: center;
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
 
+.trip-info img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.trip-info figcaption {
+    padding: 15px;
+}
+
+.trip-info h2 {
+    margin-bottom: 10px;
+}
+
+/* Trips Table */
+.trips-table {
+    width: 100%;
+    margin: 1rem auto;
+}
+
+.trips-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.trips-table th,
+.trips-table td {
+    border: 1px solid #333;
+    padding: 0.75rem;
+    text-align: left;
+}
+
+.trips-table th {
+    background-color: var(--secondary-color);
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+    .trip-info {
+        grid-template-columns: 1fr;
+    }
+}
