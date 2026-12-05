@@ -148,19 +148,6 @@ article {
     color: var(--primary-color);
 }
 
-/* 10. Hero Heading Styling */
-.hero h1 {
-    position: absolute;
-    top: 20px;
-    width: 100%;
-    padding: 16px;
-    text-align: center;
-    opacity: 0.7;
-    background-color: var(--accent1-color);
-    color: var(--accent2-color);
-
-}
-
 /*  Hero Article Styling */
 .hero article {
     position: absolute;
@@ -491,4 +478,168 @@ header nav {
     .trip-info {
         grid-template-columns: 1fr;
     }
+}
+
+/* Home Page Hero Section */
+.hero {
+    position: relative;
+    width: 100%;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Home Page Hero Heading */
+.hero h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    color: white;
+    background-color: rgba(38, 56, 80, 0.7);
+    padding: 20px;
+}
+
+/* Home Page Adventure Section */
+.adventure {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.adventure h2 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+}
+
+.adventure-item {
+    display: inline-block;
+    width: 45%;
+    vertical-align: top;
+    margin: 1%;
+}
+
+.adventure-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.adventure-item h3 {
+    margin: 15px 0;
+    color: var(--primary-color);
+}
+
+.adventure-item p {
+    line-height: 1.6;
+}
+
+/* Home Page Call-to-Action Section */
+.call-to-action {
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.call-to-action h2 {
+    color: var(--accent2-color);
+    margin-bottom: 25px;
+}
+
+.call-to-action a {
+    display: inline-block;
+    background-color: var(--accent2-color);
+    color: var(--primary-color);
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.call-to-action a:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Home Page Newsletter Section */
+.newsletter {
+    background-color: var(--secondary-color);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.newsletter h2 {
+    color: var(--primary-color);
+    margin-bottom: 25px;
+}
+
+.newsletter form {
+    max-width: 450px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.newsletter label {
+    text-align: left;
+    font-weight: bold;
+}
+
+.newsletter input {
+    padding: 12px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.newsletter button {
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background-color: var(--accent1-color);
+}
+
+@media screen and (max-width: 600px) {
+    .newsletter {
+        padding: 25px 15px;
+    }
+
+    .newsletter form {
+        width: 100%;
+    }
+
+    .newsletter input,
+    .newsletter button {
+        width: 100%;
+    }
+
+    /* Home Page Adventure Mobile Layout */
+    .adventure-item {
+        width: 100%;
+        margin: 1rem 0;
+    }
+
+    .hero h1 {
+        font-size: 1.2rem;
+        padding: 10px;
+    }
+}
+
+.purpose {
+    text-align: center;
+    padding: 2rem;
+    line-height: 1.6;
 }
